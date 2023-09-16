@@ -6,5 +6,22 @@
  - [Plane state module](https://github.com/RagingLightning/TS3CallsignHelper/wiki/Plane-State-Module)
 # [For Developers]()
 - [Getting Started]()
-## API Reference
-- [IViewModel]()
+- API Reference
+    - General
+        - [ICallsignHelperModule]()
+        - [IDependencyStore]()
+        - [ILoggerService]()
+    - User Interface
+        - [IViewStore]()
+        - [IViewModel]()
+    - Game Data
+        - [IAirportDataStore]()
+        - [IGameStateStore]()
+    - Log Parsing
+        - [IGameLogParser]()
+        - [ILogEntryParser]()
+    - Events
+        - [AirplaneChangedEvent]()
+        - [GameSessionStartedEvent]()
+        - [PlaneStateChangedEvent]()
+        - [PlayerPositionChangedEvent]()
