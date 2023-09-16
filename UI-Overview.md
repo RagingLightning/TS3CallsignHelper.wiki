@@ -1,5 +1,3 @@
-# UI Overview
-
 ## Initialization
 When the program first starts, it begins reading everything that has happened in the game so far. During this time, the initialization screen will be shown:
 
