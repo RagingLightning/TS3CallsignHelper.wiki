@@ -11,6 +11,8 @@
         - [ICallsignHelperModule]()
         - [IDependencyStore]()
         - [ILoggerService]()
+        - [INavigationService]()
+        - [IGuiMessageService]()
     - User Interface
         - [IViewStore]()
         - [IViewModel]()
