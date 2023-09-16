@@ -15,4 +15,5 @@ the classification of frequencies is based on the "write" field. To be classifie
 - Ground: GROUND, APRON
 - Tower: TOWER
 - Departure: DEPARTURE, CENTER, RADAR
+
 if none applies, the frequency won't be displayed and a warning will be shown when the module is loaded.
