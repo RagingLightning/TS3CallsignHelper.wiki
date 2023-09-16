@@ -1,6 +1,6 @@
 # [Getting Started](https://github.com/RagingLightning/TS3CallsignHelper/wiki/Getting-Started)
 # [UI Overview]()
- - [Frequencies module]()
+ - [Frequencies module](https://github.com/RagingLightning/TS3CallsignHelper/wiki/Frequency-Information-Module)
  - [Callsign information module]()
  - [Command suggestion module]()
  - [Plane state module]()
